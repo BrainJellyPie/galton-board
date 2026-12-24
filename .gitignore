@@ -1,0 +1,10 @@
+data/
+results/
+cache/
+__pycache__/
+*.pyc
+*.log
+.ipynb_checkpoints/
+.idea/
+.vscode/
+.DS_Store

@@ -1,0 +1,16 @@
+numpy==2.5.3
+pandas==3.0.5
+scipy==1.18.1
+scikit-learn==1.9.1
+joblib==1.6.0
+lightgbm==4.7.0
+catboost==1.2.10
+ngboost==0.7.0
+quantile-forest==1.5.0
+torch==2.16.0
+tabpfn==10.5.0
+calpit==0.2.0
+lightning==2.6.6
+crepes==0.9.1
+netcal==1.4.0
+pyarrow==27.0.0
